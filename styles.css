@@ -75,6 +75,7 @@
 }
 @media(max-width: 850px){
   .hero-photo-wrap{width:min(100%, 290px);justify-self:center;transform:translate(-10px, -24px)}
+  .hero-photo{margin-top: 48px}
   .photo-index{right:-18px}
 }
 @media(max-width: 600px){
