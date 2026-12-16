@@ -14,8 +14,21 @@
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="#top">P<span>P</span></a>
-      <nav aria-label="Основная навигация">
+      <div class="brand-group">
+        <a class="brand" href="#top" aria-label="На главную">P<span>P</span></a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <nav id="main-navigation" aria-label="Основная навигация">
         <a href="#about">Обо мне</a>
         <a href="#focus">Направления</a>
         <a href="#work">Практика</a>
@@ -482,5 +495,6 @@
         </footer>
       </section>
     </main>
+    <script src="script.js" defer></script>
   </body>
 </html>
